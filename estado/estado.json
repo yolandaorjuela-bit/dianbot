@@ -1,6 +1,6 @@
 {
   "tramites_vistos": [],
   "fallando_desde": "2026-12-15T11:00:57.815Z",
-  "alerta_falla_enviada": false,
+  "alerta_falla_enviada": true,
   "ultimo_latido": "2026-12-14T12:04:11.458Z"
 }
